@@ -96,7 +96,46 @@
   <ellipse class="cloud1" cx="120" cy="28" rx="35" ry="12" fill="rgba(255,255,255,0.12)"/>
   <ellipse class="cloud2" cx="600" cy="50" rx="65" ry="18" fill="rgba(255,255,255,0.12)"/>
   <ellipse class="cloud2" cx="625" cy="40" rx="40" ry="13" fill="rgba(255,255,255,0.12)"/>
-  
+  <circle class="snow" cx="111.0" cy="182.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:0.00s;animation-duration:1.20s"/>
+  <circle class="snow" cx="448.0" cy="13.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:0.15s;animation-duration:1.50s"/>
+  <circle class="snow" cx="785.0" cy="39.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:0.30s;animation-duration:1.80s"/>
+  <circle class="snow" cx="222.0" cy="65.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:0.45s;animation-duration:2.10s"/>
+  <circle class="snow" cx="559.0" cy="91.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:0.60s;animation-duration:2.40s"/>
+  <circle class="snow" cx="896.0" cy="117.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:0.75s;animation-duration:1.20s"/>
+  <circle class="snow" cx="333.0" cy="143.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:0.90s;animation-duration:1.50s"/>
+  <circle class="snow" cx="670.0" cy="169.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:1.05s;animation-duration:1.80s"/>
+  <circle class="snow" cx="107.0" cy="0.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:1.20s;animation-duration:2.10s"/>
+  <circle class="snow" cx="444.0" cy="26.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:1.35s;animation-duration:2.40s"/>
+  <circle class="snow" cx="781.0" cy="52.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:1.50s;animation-duration:1.20s"/>
+  <circle class="snow" cx="218.0" cy="78.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:1.65s;animation-duration:1.50s"/>
+  <circle class="snow" cx="555.0" cy="104.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:1.80s;animation-duration:1.80s"/>
+  <circle class="snow" cx="892.0" cy="130.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:1.95s;animation-duration:2.10s"/>
+  <circle class="snow" cx="329.0" cy="156.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:0.10s;animation-duration:2.40s"/>
+  <circle class="snow" cx="666.0" cy="182.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:0.25s;animation-duration:1.20s"/>
+  <circle class="snow" cx="103.0" cy="13.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:0.40s;animation-duration:1.50s"/>
+  <circle class="snow" cx="440.0" cy="39.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:0.55s;animation-duration:1.80s"/>
+  <circle class="snow" cx="777.0" cy="65.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:0.70s;animation-duration:2.10s"/>
+  <circle class="snow" cx="214.0" cy="91.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:0.85s;animation-duration:2.40s"/>
+  <circle class="snow" cx="551.0" cy="117.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:1.00s;animation-duration:1.20s"/>
+  <circle class="snow" cx="888.0" cy="143.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:1.15s;animation-duration:1.50s"/>
+  <circle class="snow" cx="325.0" cy="169.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:1.30s;animation-duration:1.80s"/>
+  <circle class="snow" cx="662.0" cy="0.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:1.45s;animation-duration:2.10s"/>
+  <circle class="snow" cx="99.0" cy="26.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:1.60s;animation-duration:2.40s"/>
+  <circle class="snow" cx="436.0" cy="52.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:1.75s;animation-duration:1.20s"/>
+  <circle class="snow" cx="773.0" cy="78.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:1.90s;animation-duration:1.50s"/>
+  <circle class="snow" cx="210.0" cy="104.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:0.05s;animation-duration:1.80s"/>
+  <circle class="snow" cx="547.0" cy="130.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:0.20s;animation-duration:2.10s"/>
+  <circle class="snow" cx="884.0" cy="156.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:0.35s;animation-duration:2.40s"/>
+  <circle class="snow" cx="321.0" cy="182.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:0.50s;animation-duration:1.20s"/>
+  <circle class="snow" cx="658.0" cy="13.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:0.65s;animation-duration:1.50s"/>
+  <circle class="snow" cx="95.0" cy="39.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:0.80s;animation-duration:1.80s"/>
+  <circle class="snow" cx="432.0" cy="65.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:0.95s;animation-duration:2.10s"/>
+  <circle class="snow" cx="769.0" cy="91.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:1.10s;animation-duration:2.40s"/>
+  <circle class="snow" cx="206.0" cy="117.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:1.25s;animation-duration:1.20s"/>
+  <circle class="snow" cx="543.0" cy="143.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:1.40s;animation-duration:1.50s"/>
+  <circle class="snow" cx="880.0" cy="169.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:1.55s;animation-duration:1.80s"/>
+  <circle class="snow" cx="317.0" cy="0.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:1.70s;animation-duration:2.10s"/>
+  <circle class="snow" cx="654.0" cy="26.0" r="1.5" fill="#ddeeff" opacity="0.8" style="animation-delay:1.85s;animation-duration:2.40s"/>
 
   <!-- Ground -->
   <rect x="0" y="195" width="900" height="65" fill="url(#gnd)"/>
@@ -2330,11 +2369,38 @@
     <rect class="win" x="872.4" y="169.0"
           width="2.5" height="2.5" fill="#e0f0ff" rx="0.5"
           style="animation-delay:4.8s"/></g>
-  <g>
-    <rect x="882.7" y="189" width="16.3" height="6" fill="#0a2040"/>
-    <rect x="887.6" y="189" width="2" height="5" fill="#5a3a1a"/>
-    <ellipse cx="888.6" cy="187.0" rx="4" ry="4" fill="#1f6feb"/>
-  </g>
+  <g class="col" data-week="51"><rect x="882.7" y="129" width="16.3" height="66"
+    fill="#3178c6" rx="1"/><polygon points="882.7,129 890.8,121.0 899.0,129"
+      fill="#1a5fa0"/><rect class="win" x="889.7" y="133.0"
+          width="2.5" height="2.5" fill="#e0f0ff" rx="0.5"
+          style="animation-delay:0.3s"/>
+    <rect class="win" x="894.7" y="133.0"
+          width="2.5" height="2.5" fill="#e0f0ff" rx="0.5"
+          style="animation-delay:0.6s"/>
+    <rect class="win" x="884.7" y="143.0"
+          width="2.5" height="2.5" fill="#e0f0ff" rx="0.5"
+          style="animation-delay:0.9s"/>
+    <rect class="win" x="889.7" y="143.0"
+          width="2.5" height="2.5" fill="#e0f0ff" rx="0.5"
+          style="animation-delay:1.2s"/>
+    <rect class="win" x="884.7" y="153.0"
+          width="2.5" height="2.5" fill="#e0f0ff" rx="0.5"
+          style="animation-delay:1.8s"/>
+    <rect class="win" x="894.7" y="153.0"
+          width="2.5" height="2.5" fill="#e0f0ff" rx="0.5"
+          style="animation-delay:2.4s"/>
+    <rect class="win" x="889.7" y="163.0"
+          width="2.5" height="2.5" fill="#e0f0ff" rx="0.5"
+          style="animation-delay:3.0s"/>
+    <rect class="win" x="894.7" y="163.0"
+          width="2.5" height="2.5" fill="#e0f0ff" rx="0.5"
+          style="animation-delay:3.3s"/>
+    <rect class="win" x="884.7" y="173.0"
+          width="2.5" height="2.5" fill="#e0f0ff" rx="0.5"
+          style="animation-delay:3.6s"/>
+    <rect class="win" x="889.7" y="173.0"
+          width="2.5" height="2.5" fill="#e0f0ff" rx="0.5"
+          style="animation-delay:3.9s"/></g>
 
   <!-- Train -->
   
@@ -2402,7 +2468,7 @@
   <g>
     <rect x="8" y="8" width="200" height="22" rx="4" fill="rgba(0,0,0,0.5)"/>
     <text x="14" y="22" font-family="monospace" font-size="10" fill="#58a6ff">
-      🌍 szymszaj's GitWorld · 608 commits
+      🌍 szymszaj's GitWorld · 610 commits
     </text>
   </g>
   <g>
